@@ -1,5 +1,5 @@
 {
   "name": "Coffee Flap: Python Game Studio",
-  "description": "An interactive React-based studio to generate, simulate, and export a Flappy Bird-style Python game with a coffee-themed twist. Features a built-in game simulator and a Gemini-powered coding assistant.",
+  "description": "An interactive React-based studio to generate, simulate, and export a coffee-themed Flappy Bird game in Python. Features a high-fidelity simulator and standalone code generation.",
   "requestFramePermissions": []
 }
